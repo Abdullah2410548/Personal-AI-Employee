@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "cf5dda8583f3c1f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1378a7de614d6cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "658d095015b4aaa7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Checklist_Approval.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Checklist_Approval"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7d045f0794e686eb",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e2a8a888888fcbe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f1a51acadd982b9d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b7c3ce7e5f9ed2b3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "93696d7a6a17857b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "382dca8f2cd736a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "08c1be29d79cbdb4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4c05999e0bd29cb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "3a092407a214701f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c3630b8bf4bf8708",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b425647206041bba",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "fa7f034c183e76f9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f1a51acadd982b9d",
+  "lastOpenFiles": [
+    "Needs_Action/2026-03-05_08-56-54_email_Product Update Automatic enablement of new OpenTel.md",
+    "Needs_Action/2026-03-05_08-56-54_email_Front End Developer Urgently Hiring  WeUno Technol.md",
+    "Needs_Action/2026-03-05_08-56-54_email_Customer Support Specialist Night Shift  Softvira.md",
+    "Needs_Action/2026-03-05_08-56-54_email_vijay kumar Ziz Tech is hiring in Karāchi Apply No.md",
+    "Needs_Action/2026-03-05_08-56-54_email_Front End Developer  Sevto Technologies.md",
+    "Needs_Action/2026-03-05_08-56-54_email_Front end Developer  Fintech.md",
+    "Needs_Action/2026-03-05_08-56-54_email_One login to connect Glassdoor and Indeed.md",
+    "Needs_Action/2026-03-05_08-56-54_email_vijay kumar is hiring in Karāchi Apply Now.md",
+    "Needs_Action/2026-03-05_08-56-54_email_Customer Support Representative  Remedial Medical .md",
+    "Logs/gmail_watcher_2026-03-05.log",
+    "Needs_Action/2026-03-05_08-56-54_email_2-Step Verification turned on.md",
+    "token.json",
+    "credentials.json",
+    "__pycache__/gmail_watcher.cpython-313.pyc",
+    "gmail_watcher.py",
+    "credentials.json.json",
+    "Logs/file_watcher_2026-03-05.log",
+    "Needs_Action/kite.md",
+    "Needs_Action/2026-03-05_08-01-28_kite.md",
+    "Inbox/kite.md",
+    "kite.md",
+    "type.md",
+    "__pycache__/file_watcher.cpython-313.pyc",
+    "__pycache__",
+    "Inbox/xtra.md",
+    "Inbox/type.md",
+    "Dashboard.md",
+    "Needs_Action.md",
+    "Needs_Action/2026-03-04_13-58-18_03.md",
+    "Inbox/2026-03-04_13-58-18_03.jpg",
+    "file_watcher.py",
+    "Company_Handbook.md",
+    "Welcome.md"
+  ]
+}
